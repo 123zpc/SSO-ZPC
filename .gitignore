@@ -1,0 +1,21 @@
+# Build
+target/
+out/
+.next/
+
+# Local runtime
+.run/
+data/
+
+# Maven / Node local caches
+.m2/
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+Thumbs.db
+Desktop.ini

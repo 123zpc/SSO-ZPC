@@ -1,0 +1,23 @@
+server:
+  port: ${DEMO_CLIENT_PORT:8081}
+
+spring:
+  application:
+    name: demo-client
+
+demo:
+  client:
+    public-base-url: ${DEMO_CLIENT_PUBLIC_BASE_URL}
+
+sso:
+  client:
+    enabled: true
+    auth-server: ${SSO_SERVER_PUBLIC_BASE_URL}
+    client-id: demo-client
+    client-secret: demo-secret
+    public-base-url: ${demo.client.public-base-url}
+    redirect-uri: ${DEMO_CLIENT_REDIRECT_URI:}
+    callback-path: /login/oauth2/sso
+    scope: openid profile email service.read
+    permit-paths:
+      - /
